@@ -2,6 +2,7 @@
 .lse-summary-section,
 .lse-ranking-section,
 .lse-gbp-section,
+.lse-testimonials-section,
 .lse-site-section,
 .lse-authority-section,
 .lse-reporting-section,
@@ -336,6 +337,117 @@
 
 .lse-site-section {
   background: var(--white);
+}
+
+.lse-testimonials-section {
+  background: #09111f;
+  color: var(--white);
+}
+
+.lse-testimonials-heading {
+  max-width: 1160px;
+}
+
+.lse-testimonials-heading .eyebrow {
+  color: #d3adff;
+}
+
+.lse-testimonials-heading h2 {
+  max-width: 1050px;
+  margin: 0;
+  font-size: clamp(50px, 5.6vw, 88px);
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -.062em;
+}
+
+.lse-testimonials-heading > p:last-child {
+  max-width: 850px;
+  margin: 30px 0 0;
+  color: rgba(255,255,255,.67);
+  font-size: 18px;
+  line-height: 1.65;
+}
+
+.lse-testimonial-grid {
+  margin-top: clamp(58px, 7vw, 94px);
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.lse-testimonial-grid blockquote {
+  min-height: 440px;
+  margin: 0;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  border: 1px solid rgba(255,255,255,.22);
+  background: #171d29;
+  clip-path: polygon(0 0, calc(100% - 34px) 0, 100% 34px, 100% 100%, 0 100%);
+}
+
+.lse-testimonial-grid blockquote::after {
+  content: "";
+  width: 48px;
+  height: 1px;
+  position: absolute;
+  top: 16px;
+  right: -7px;
+  background: rgba(255,255,255,.28);
+  transform: rotate(45deg);
+}
+
+.lse-review-stars {
+  color: #f5b400;
+  font-size: 18px;
+  letter-spacing: .12em;
+}
+
+.lse-testimonial-grid blockquote > p {
+  margin: 28px 0 34px;
+  color: rgba(255,255,255,.88);
+  font-size: 17px;
+  font-weight: 680;
+  line-height: 1.68;
+}
+
+.lse-testimonial-grid footer {
+  margin-top: auto;
+  padding-top: 25px;
+  display: grid;
+  grid-template-columns: 52px 1fr;
+  align-items: center;
+  gap: 14px;
+  border-top: 1px solid rgba(255,255,255,.18);
+}
+
+.lse-testimonial-grid footer > span {
+  width: 52px;
+  height: 52px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(255,255,255,.32);
+  border-radius: 50%;
+  background: var(--purple-dark);
+  color: var(--white);
+  font-size: 14px;
+  font-weight: 900;
+}
+
+.lse-testimonial-grid footer > div {
+  display: grid;
+  gap: 5px;
+}
+
+.lse-testimonial-grid footer strong {
+  font-size: 18px;
+}
+
+.lse-testimonial-grid footer small {
+  color: rgba(255,255,255,.56);
+  font-size: 13px;
 }
 
 .lse-site-grid {
@@ -788,7 +900,8 @@
 
   .lse-factor-grid,
   .lse-industry-grid,
-  .lse-resource-grid {
+  .lse-resource-grid,
+  .lse-testimonial-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 
@@ -807,6 +920,7 @@
   .lse-summary-section,
   .lse-ranking-section,
   .lse-gbp-section,
+  .lse-testimonials-section,
   .lse-site-section,
   .lse-authority-section,
   .lse-reporting-section,
@@ -832,10 +946,16 @@
   .lse-site-grid,
   .lse-industry-grid,
   .lse-resource-grid,
+  .lse-testimonial-grid,
   .lse-tampa-insights-grid,
   .lse-buyer-grid,
   .lse-check-list {
     grid-template-columns: 1fr;
+  }
+
+  .lse-testimonial-grid blockquote {
+    min-height: 390px;
+    padding: 26px;
   }
 
   .lse-factor-grid article {

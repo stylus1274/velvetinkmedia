@@ -56,6 +56,39 @@ const process = [
   ["04", "Measure and refine", "We track meaningful movement, explain what changed, and adjust the strategy using rankings, visibility, engagement, and lead data."],
 ];
 
+const testimonials = [
+  {
+    name: "Derek Wohlfiel",
+    initials: "DW",
+    quote: "Incredible service to our needs, thinking outside of the box and thinking as if they were the business owners. We have seen a significant increase in traffic and revenue from the service provided. Highly recommend!",
+  },
+  {
+    name: "Mona Henri",
+    initials: "MH",
+    quote: "Working with Velvet Ink Media for over 10 years has been extremely successful for my optical boutique, business, and reputation. From the beginning, I put my complete faith in them and they have never let me down. They are always a quick email or phone call away and respond in a timely manner.",
+  },
+  {
+    name: "Greg Wohl",
+    initials: "GW",
+    quote: "Velvet Ink and I have been working together for over seven years. They are straight to the point, upfront, and realistic. Their work is awesome, and the instructional videos allow me to make adjustments myself, saving money and time. I highly recommend them!",
+  },
+  {
+    name: "Crystal Richardson",
+    initials: "CR",
+    quote: "I have used Velvet Ink Media to get SEO services for my website and I am pleased with the results. I would highly recommend this company for SEO services.",
+  },
+  {
+    name: "Erica Guzman",
+    initials: "EG",
+    quote: "I've been working with Velvet Ink Media for a number of months. They are responsive and very open to new ideas to improve website development and design as well as SEO. They also have good suggestions that I believe will continue to grow my business. Highly recommend.",
+  },
+  {
+    name: "Marc Nussbaum",
+    initials: "MN",
+    quote: "Excellent company to work with. Professional and always willing to tailor to our needs.",
+  },
+];
+
 const industries = [
   ["Home services", "Plumbers, roofers, remodelers, electricians, HVAC companies, landscapers, and other service-area businesses."],
   ["Professional services", "Law firms, accountants, consultants, financial professionals, and businesses built around expertise and trust."],
@@ -364,6 +397,26 @@ export default function LocalSeoPage() {
           <div className="lse-gbp-actions"><span>Website</span><span>Directions</span><span>Call</span></div>
           <div className="lse-gbp-health"><div><small>Business information</small><strong>Accurate and consistent</strong></div><b>NAP</b></div>
           <div className="lse-gbp-health"><div><small>Profile content</small><strong>Aligned with demand</strong></div><b>Services</b></div>
+        </div>
+      </section>
+
+      <section className="lse-testimonials-section" aria-labelledby="local-seo-testimonials-title">
+        <div className="lse-testimonials-heading">
+          <p className="eyebrow">Client reviews</p>
+          <h2 id="local-seo-testimonials-title">What clients say about working with Velvet Ink Media.</h2>
+          <p>Long-term partnerships, responsive support, practical guidance, and results clients can see in their businesses.</p>
+        </div>
+        <div className="lse-testimonial-grid">
+          {testimonials.map((testimonial) => (
+            <blockquote key={testimonial.name}>
+              <div className="lse-review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p>“{testimonial.quote}”</p>
+              <footer>
+                <span aria-hidden="true">{testimonial.initials}</span>
+                <div><strong>{testimonial.name}</strong><small>5-star Google review</small></div>
+              </footer>
+            </blockquote>
+          ))}
         </div>
       </section>
 
