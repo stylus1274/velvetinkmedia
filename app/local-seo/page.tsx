@@ -289,7 +289,7 @@ export default function LocalSeoPage() {
         <div className="lse-hero-copy">
           <p className="eyebrow">Tampa local SEO company</p>
           <h1>Local SEO services for <span>Tampa businesses.</span></h1>
-          <p className="lse-lead">As a Tampa SEO company, we connect Google Business Profile optimization, local content, technical SEO, reviews, citations, and reporting to help nearby customers find and choose your business.</p>
+          <p className="lse-lead">We help Tampa businesses improve Google Maps visibility, earn stronger local organic rankings, and turn high-intent searches into calls, appointments, visits, and qualified leads.</p>
           <div className="hero-actions">
             <SiteLink className="button button-purple" href="/contact">Request a Local SEO Audit</SiteLink>
             <SiteLink className="button button-outline" href="#services">Explore Local SEO Services</SiteLink>
