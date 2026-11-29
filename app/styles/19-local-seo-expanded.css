@@ -565,6 +565,64 @@
   background: var(--purple-soft);
 }
 
+.lse-partner-section {
+  padding: clamp(92px, 10vw, 156px) clamp(24px, 7vw, 112px);
+  display: grid;
+  grid-template-columns: .82fr 1.18fr;
+  gap: clamp(60px, 9vw, 145px);
+  background: var(--lime-soft);
+}
+
+.lse-partner-heading h2 {
+  margin: 0;
+  font-size: clamp(50px, 5.6vw, 88px);
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -.062em;
+}
+
+.lse-partner-heading > p:not(.eyebrow) {
+  max-width: 700px;
+  color: var(--muted);
+  line-height: 1.65;
+}
+
+.lse-partner-heading .button {
+  margin-top: 24px;
+}
+
+.lse-partner-grid {
+  border-top: 2px solid var(--ink);
+}
+
+.lse-partner-grid article {
+  padding: 28px 0;
+  display: grid;
+  grid-template-columns: 52px 1fr;
+  gap: 22px;
+  border-bottom: 2px solid var(--ink);
+}
+
+.lse-partner-grid article > span {
+  color: var(--purple-dark);
+  font-size: 13px;
+  font-weight: 900;
+  letter-spacing: .12em;
+}
+
+.lse-partner-grid h3 {
+  margin: 0 0 10px;
+  font-size: clamp(29px, 2.7vw, 44px);
+  line-height: 1;
+  letter-spacing: -.045em;
+}
+
+.lse-partner-grid p {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.58;
+}
+
 .lse-buyer-grid article {
   background: var(--white);
 }
@@ -723,7 +781,8 @@
   .lse-summary-section,
   .lse-gbp-section,
   .lse-authority-section,
-  .lse-reporting-section {
+  .lse-reporting-section,
+  .lse-partner-section {
     grid-template-columns: 1fr;
   }
 
@@ -757,6 +816,16 @@
   .lse-buyer-section {
     padding-left: 20px;
     padding-right: 20px;
+  }
+
+  .lse-partner-section {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .lse-partner-grid article {
+    grid-template-columns: 40px 1fr;
+    gap: 12px;
   }
 
   .lse-factor-grid,

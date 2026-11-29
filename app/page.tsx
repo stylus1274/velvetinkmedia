@@ -692,7 +692,7 @@ export default function Home() {
                   href="/local-seo"
                   aria-label={`Learn more about ${capability.title}`}
                 >
-                  Learn More <ArrowIcon />
+                  Explore {capability.title} <ArrowIcon />
                 </SiteLink>
               </div>
             </article>

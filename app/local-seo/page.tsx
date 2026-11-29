@@ -289,7 +289,7 @@ export default function LocalSeoPage() {
         <div className="lse-hero-copy">
           <p className="eyebrow">Tampa local SEO company</p>
           <h1>Local SEO services for <span>Tampa businesses.</span></h1>
-          <p className="lse-lead">We help Tampa businesses improve Google Maps visibility, earn stronger local organic rankings, and turn high-intent searches into calls, appointments, visits, and qualified leads.</p>
+          <p className="lse-lead">As a Tampa SEO company, we connect Google Business Profile optimization, local content, technical SEO, reviews, citations, and reporting to help nearby customers find and choose your business.</p>
           <div className="hero-actions">
             <SiteLink className="button button-purple" href="/contact">Request a Local SEO Audit</SiteLink>
             <SiteLink className="button button-outline" href="#services">Explore Local SEO Services</SiteLink>
@@ -301,8 +301,8 @@ export default function LocalSeoPage() {
         <div className="lse-hero-visual" aria-label="Local SEO performance dashboard">
           <div className="lse-grid" aria-hidden="true" />
           <div className="lse-laptop-frame"><Image src="/velvet-ink-hero-laptop.webp" width={1254} height={1254} alt="Local SEO dashboard showing Tampa map rankings and search performance" preload /></div>
-          <div className="lse-map-card"><span className="lse-map-pin" aria-hidden="true" /><div><strong>Google Maps</strong><small>Local visibility improving</small></div><b>+38%</b></div>
-          <div className="lse-rank-card"><small>Priority search</small><strong>#3</strong><span>Up 6 positions</span></div>
+          <div className="lse-map-card"><span className="lse-map-pin" aria-hidden="true" /><div><strong>Google Maps</strong><small>Local pack + organic visibility</small></div><b>Tampa</b></div>
+          <div className="lse-rank-card"><small>Connected strategy</small><strong>SEO</strong><span>Maps + organic search</span></div>
         </div>
       </section>
 
@@ -362,8 +362,8 @@ export default function LocalSeoPage() {
             <div className="lse-gbp-logo">V</div><div><strong>Velvet Ink Media</strong><p>Marketing agency · Tampa, FL</p><span>★★★★★</span> <small>Local marketing and SEO services</small></div>
           </article>
           <div className="lse-gbp-actions"><span>Website</span><span>Directions</span><span>Call</span></div>
-          <div className="lse-gbp-health"><div><small>Profile completeness</small><strong>Strong</strong></div><b>92%</b></div>
-          <div className="lse-gbp-health"><div><small>Local relevance</small><strong>Improving</strong></div><b>+24%</b></div>
+          <div className="lse-gbp-health"><div><small>Business information</small><strong>Accurate and consistent</strong></div><b>NAP</b></div>
+          <div className="lse-gbp-health"><div><small>Profile content</small><strong>Aligned with demand</strong></div><b>Services</b></div>
         </div>
       </section>
 
@@ -417,6 +417,21 @@ export default function LocalSeoPage() {
           <p>You should understand what we are doing, why it matters, what changed, and whether the work is creating better opportunities for the business.</p>
         </div>
         <div className="lse-process-grid">{process.map(([number, title, copy]) => <article key={number}><span>{number}</span><h3>{title}</h3><p>{copy}</p></article>)}</div>
+      </section>
+
+      <section className="lse-partner-section">
+        <div className="lse-partner-heading">
+          <p className="eyebrow">Why choose Velvet Ink Media</p>
+          <h2>A Tampa SEO company that makes the work accountable.</h2>
+          <p>Effective SEO services need more than a list of monthly tasks. We connect each recommendation to a search opportunity, document what changed, and measure whether stronger visibility is producing better customer actions and qualified leads.</p>
+          <SiteLink className="button button-purple" href="/contact">Discuss Your Tampa Market</SiteLink>
+        </div>
+        <div className="lse-partner-grid">
+          <article><span>01</span><div><h3>Local market judgment</h3><p>Tampa neighborhoods, service areas, competition, and proximity create different opportunities. We prioritize the places and searches that match how the business actually operates.</p></div></article>
+          <article><span>02</span><div><h3>Proof before promises</h3><p>We establish a baseline, record meaningful changes, and show the evidence behind recommendations. We do not guarantee rankings or manufacture results that the data cannot support.</p></div></article>
+          <article><span>03</span><div><h3>One connected strategy</h3><p>Profile optimization, website content, technical SEO, authority, reputation, and conversion experience work together instead of being managed as unrelated tasks.</p></div></article>
+          <article><span>04</span><div><h3>Reporting you can use</h3><p>Reports connect rankings and map coverage with calls, forms, appointments, lead quality, and business context so the next decision is clear.</p></div></article>
+        </div>
       </section>
 
       <section className="lse-reporting-section">
