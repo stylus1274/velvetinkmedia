@@ -63,9 +63,9 @@ const audiences = [
 ];
 
 export const metadata = {
-  title: "Tampa Web Design Services | Velvet Ink Media",
+  title: "Tampa Web Design Company | Custom Websites | Velvet Ink Media",
   description:
-    "Conversion-focused web design for Tampa businesses, built with strong UX, SEO, GEO, AEO, analytics, and lead generation foundations.",
+    "Custom Tampa web design and website development focused on UX, search visibility, performance, and generating qualified leads.",
   alternates: { canonical: "https://velvetinkmedia.com/web-design" },
 };
 
@@ -84,12 +84,13 @@ export default function WebDesignPage() {
 
       <section className="wds-hero">
         <div className="wds-hero-copy">
-          <p className="eyebrow">Web design services for Tampa businesses</p>
-          <h1>Websites built to <span>work harder.</span></h1>
+          <p className="eyebrow">Tampa web design &amp; website development</p>
+          <h1>Tampa web design <span>built to work harder.</span></h1>
           <p className="wds-lead">
-            We design structured, conversion-focused websites that
-            communicate clearly, support search visibility, and give every
-            marketing channel a stronger place to send people.
+            Velvet Ink Media designs custom, conversion-focused websites for
+            Tampa businesses. We combine strategy, UX, website development,
+            SEO foundations, and analytics to create websites that are easier
+            to find, trust, and act on.
           </p>
           <div className="hero-actions">
             <SiteLink className="button button-purple" href="/contact">Start a Website Project</SiteLink>
