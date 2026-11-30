@@ -349,6 +349,18 @@
   background: #f3ebff;
 }
 
+.lse-lead-section-secondary {
+  background: #eaf4ff;
+}
+
+.lse-lead-section-secondary .eyebrow {
+  color: #2458d3;
+}
+
+.lse-lead-section-secondary .lse-lead-form {
+  box-shadow: 12px 12px 0 #2458d3;
+}
+
 .lse-lead-copy h2 {
   max-width: 720px;
   margin: 0;
@@ -1117,6 +1129,10 @@
 
   .lse-lead-form {
     box-shadow: 7px 7px 0 var(--purple-dark);
+  }
+
+  .lse-lead-section-secondary .lse-lead-form {
+    box-shadow: 7px 7px 0 #2458d3;
   }
 
   .lse-lead-form-grid {

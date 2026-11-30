@@ -7,7 +7,17 @@ type SubmissionState =
   | { type: "idle"; message: "" }
   | { type: "success" | "error"; message: string };
 
-export default function LocalSeoLeadForm() {
+type LocalSeoLeadFormProps = {
+  goalLabel?: string;
+  goalPlaceholder?: string;
+  submitLabel?: string;
+};
+
+export default function LocalSeoLeadForm({
+  goalLabel = "What would you like to improve?",
+  goalPlaceholder = "Tell us about your visibility, rankings, leads, or Google Business Profile.",
+  submitLabel = "Request a Local SEO Review",
+}: LocalSeoLeadFormProps) {
   const startedAt = useRef(0);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submission, setSubmission] = useState<SubmissionState>({
@@ -107,11 +117,11 @@ export default function LocalSeoLeadForm() {
           />
         </label>
         <label className="lse-lead-form-wide">
-          What would you like to improve?
+          {goalLabel}
           <textarea
             name="projectDetails"
             rows={3}
-            placeholder="Tell us about your visibility, rankings, leads, or Google Business Profile."
+            placeholder={goalPlaceholder}
             minLength={10}
             maxLength={5000}
             required
@@ -126,7 +136,7 @@ export default function LocalSeoLeadForm() {
       </div>
       <div className="lse-lead-form-actions">
         <button type="submit" disabled={isSubmitting}>
-          {isSubmitting ? "Sending..." : "Request a Local SEO Review"}
+          {isSubmitting ? "Sending..." : submitLabel}
         </button>
         <p>
           Your information stays private. Prefer email?{" "}

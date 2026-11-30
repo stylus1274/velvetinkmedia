@@ -340,6 +340,15 @@ export default function LocalSeoPage() {
         </div>
       </section>
 
+      <section className="lse-lead-section" aria-labelledby="local-seo-lead-title">
+        <div className="lse-lead-copy">
+          <p className="eyebrow">Let&apos;s look at your local visibility</p>
+          <h2 id="local-seo-lead-title">Find out what is holding your Tampa rankings back.</h2>
+          <p>Tell us where you want to improve. We will review the opportunity and recommend a practical next step for your website, Google Business Profile, or local search strategy.</p>
+        </div>
+        <LocalSeoLeadForm />
+      </section>
+
       <section className="lse-summary-section" id="approach">
         <div>
           <p className="eyebrow">Local SEO, explained clearly</p>
@@ -421,13 +430,17 @@ export default function LocalSeoPage() {
         </div>
       </section>
 
-      <section className="lse-lead-section" aria-labelledby="local-seo-lead-title">
+      <section className="lse-lead-section lse-lead-section-secondary" aria-labelledby="local-seo-next-step-title">
         <div className="lse-lead-copy">
-          <p className="eyebrow">Let&apos;s look at your local visibility</p>
-          <h2 id="local-seo-lead-title">Find out what is holding your Tampa rankings back.</h2>
-          <p>Tell us where you want to improve. We will review the opportunity and recommend a practical next step for your website, Google Business Profile, or local search strategy.</p>
+          <p className="eyebrow">Ready for a practical next step?</p>
+          <h2 id="local-seo-next-step-title">Turn stronger local visibility into qualified leads.</h2>
+          <p>You have seen how the pieces work together. Tell us which services, Tampa neighborhoods, or lead goals matter most, and we will outline where to focus first.</p>
         </div>
-        <LocalSeoLeadForm />
+        <LocalSeoLeadForm
+          goalLabel="Where should we focus first?"
+          goalPlaceholder="Share the services, Tampa neighborhoods, or lead goals that matter most."
+          submitLabel="Plan My Next SEO Step"
+        />
       </section>
 
       <section className="lse-site-section">
