@@ -3,6 +3,7 @@ import Image from "next/image";
 import SiteHeader from "../components/SiteHeader";
 import SiteFooter from "../components/SiteFooter";
 import SiteLink from "../components/SiteLink";
+import LocalSeoLeadForm from "./LocalSeoLeadForm";
 
 const services = [
   {
@@ -418,6 +419,15 @@ export default function LocalSeoPage() {
             </blockquote>
           ))}
         </div>
+      </section>
+
+      <section className="lse-lead-section" aria-labelledby="local-seo-lead-title">
+        <div className="lse-lead-copy">
+          <p className="eyebrow">Let&apos;s look at your local visibility</p>
+          <h2 id="local-seo-lead-title">Find out what is holding your Tampa rankings back.</h2>
+          <p>Tell us where you want to improve. We will review the opportunity and recommend a practical next step for your website, Google Business Profile, or local search strategy.</p>
+        </div>
+        <LocalSeoLeadForm />
       </section>
 
       <section className="lse-site-section">
