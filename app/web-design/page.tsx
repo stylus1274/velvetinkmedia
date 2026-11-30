@@ -77,6 +77,34 @@ function ArrowIcon() {
   );
 }
 
+function HjsProofVisual() {
+  return (
+    <div className="wds-proof-browser wds-proof-hjs" aria-label="Hacker, Johnson and Smith website interface preview">
+      <div className="wds-proof-browser-bar"><i /><i /><i /><span>hackerjohnson.com</span></div>
+      <div className="wds-proof-hjs-page">
+        <header><strong>HJS</strong><span>Services&nbsp;&nbsp; Industries&nbsp;&nbsp; About</span></header>
+        <small>Tampa accounting expertise</small>
+        <h4>Clarity for complex financial decisions.</h4>
+        <p>Audit, tax, and advisory services organized around the client&apos;s next question.</p>
+      </div>
+    </div>
+  );
+}
+
+function MobilityProofVisual() {
+  return (
+    <div className="wds-proof-browser wds-proof-mobility" aria-label="Mobility Florida website interface preview">
+      <div className="wds-proof-browser-bar"><i /><i /><i /><span>mobilityfl.com</span></div>
+      <div className="wds-proof-mobility-page">
+        <header><strong>Mobility Florida</strong><span>Wheelchair-accessible vehicles</span></header>
+        <small>Choose your path</small>
+        <h4>Start with what you need to do.</h4>
+        <div><b>Shop vans</b><b>Value a trade</b><b>Get expert help</b></div>
+      </div>
+    </div>
+  );
+}
+
 export default function WebDesignPage() {
   return (
     <main className="web-design-page">
@@ -170,6 +198,61 @@ export default function WebDesignPage() {
               <ul>{item.tags.map((tag) => <li key={tag}>{tag}</li>)}</ul>
             </article>
           ))}
+        </div>
+      </section>
+
+      <section className="wds-proof-section" aria-labelledby="wds-proof-heading">
+        <div className="wds-proof-heading">
+          <p className="eyebrow">Selected client work</p>
+          <h2 id="wds-proof-heading">Web design work for Tampa Bay businesses.</h2>
+          <p>Real projects across Tampa Bay and Florida show how strategy, design, development, search, and conversion planning come together around different customer journeys.</p>
+        </div>
+
+        <div className="wds-proof-grid">
+          <article className="wds-proof-card wds-proof-card-featured">
+            <div className="wds-proof-browser wds-proof-citrus">
+              <div className="wds-proof-browser-bar"><i /><i /><i /><span>citrusdemolition.com</span></div>
+              <div className="wds-proof-citrus-image">
+                <Image
+                  src="/work/citrus-demolition-homepage.webp"
+                  alt="Citrus Demolition and Land Clearing website designed by Velvet Ink Media"
+                  fill
+                  sizes="(max-width: 760px) 92vw, 82vw"
+                />
+              </div>
+            </div>
+            <div className="wds-proof-copy">
+              <p className="eyebrow">Construction · Web design · Service-area content</p>
+              <h3>Citrus Demolition &amp; Land Clearing</h3>
+              <p>A direct, service-led website that makes demolition, land clearing, licensing, and estimate requests easy to understand.</p>
+              <p className="wds-proof-outcome"><strong>Outcome</strong> A clearer path from local service need to a qualified estimate request.</p>
+            </div>
+          </article>
+
+          <article className="wds-proof-card">
+            <HjsProofVisual />
+            <div className="wds-proof-copy">
+              <p className="eyebrow">Accounting · Website strategy · UX · SEO</p>
+              <h3>Hacker, Johnson &amp; Smith</h3>
+              <p>Specialized accounting services reorganized into a clearer, more authoritative experience for prospective clients.</p>
+              <p className="wds-proof-outcome"><strong>Outcome</strong> Stronger service pathways and a scalable foundation for search growth.</p>
+            </div>
+          </article>
+
+          <article className="wds-proof-card">
+            <MobilityProofVisual />
+            <div className="wds-proof-copy">
+              <p className="eyebrow">Mobility vehicles · Web strategy · Local SEO</p>
+              <h3>Mobility Florida</h3>
+              <p>A complex buying journey organized around inventory, trade-ins, accessibility needs, and expert assistance.</p>
+              <p className="wds-proof-outcome"><strong>Outcome</strong> Clearer routes for local shoppers, remote buyers, and ongoing search discovery.</p>
+            </div>
+          </article>
+        </div>
+
+        <div className="wds-proof-actions">
+          <SiteLink className="button button-purple" href="/contact">Discuss Your Website Project</SiteLink>
+          <SiteLink className="button button-outline" href="/work">View More Client Work</SiteLink>
         </div>
       </section>
 
