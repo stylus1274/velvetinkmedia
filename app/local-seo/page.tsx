@@ -325,7 +325,7 @@ export default function LocalSeoPage() {
           <h1>Local SEO services for <span>Tampa businesses.</span></h1>
           <p className="lse-lead">We help Tampa businesses improve Google Maps visibility, earn stronger local organic rankings, and turn high-intent searches into calls, appointments, visits, and qualified leads.</p>
           <div className="hero-actions">
-            <SiteLink className="button button-purple" href="/contact">Request a Local SEO Audit</SiteLink>
+            <SiteLink className="button button-purple" href="#local-seo-review">Request a Local SEO Audit</SiteLink>
             <SiteLink className="button button-outline" href="#services">Explore Local SEO Services</SiteLink>
           </div>
           <ul className="lse-hero-points" aria-label="Local SEO benefits">
@@ -340,13 +340,13 @@ export default function LocalSeoPage() {
         </div>
       </section>
 
-      <section className="lse-lead-section" aria-labelledby="local-seo-lead-title">
+      <section className="lse-lead-section" id="local-seo-review" aria-labelledby="local-seo-lead-title">
         <div className="lse-lead-copy">
           <p className="eyebrow">Let&apos;s look at your local visibility</p>
           <h2 id="local-seo-lead-title">Find out what is holding your Tampa rankings back.</h2>
           <p>Tell us where you want to improve. We will review the opportunity and recommend a practical next step for your website, Google Business Profile, or local search strategy.</p>
         </div>
-        <LocalSeoLeadForm />
+        <LocalSeoLeadForm formSource="below_hero" />
       </section>
 
       <section className="lse-summary-section" id="approach">
@@ -397,7 +397,7 @@ export default function LocalSeoPage() {
           <ul className="lse-check-list">
             <li>Primary and secondary category review</li><li>Services, products, attributes, and description</li><li>Name, address, phone, hours, and website accuracy</li><li>Photo, post, and question opportunities</li><li>Duplicate, suspension, and guideline risk checks</li><li>Call, website, direction, and engagement tracking</li>
           </ul>
-          <SiteLink className="button button-purple" href="/contact">Improve Your Google Profile</SiteLink>
+          <SiteLink className="button button-purple" href="#local-seo-next-step">Improve Your Google Profile</SiteLink>
         </div>
         <div className="lse-gbp-board" aria-label="Google Business Profile optimization overview">
           <div className="lse-gbp-search"><span aria-hidden="true" />local seo company tampa<b>Search</b></div>
@@ -430,13 +430,14 @@ export default function LocalSeoPage() {
         </div>
       </section>
 
-      <section className="lse-lead-section lse-lead-section-secondary" aria-labelledby="local-seo-next-step-title">
+      <section className="lse-lead-section lse-lead-section-secondary" id="local-seo-next-step" aria-labelledby="local-seo-next-step-title">
         <div className="lse-lead-copy">
           <p className="eyebrow">Ready for a practical next step?</p>
           <h2 id="local-seo-next-step-title">Turn stronger local visibility into qualified leads.</h2>
           <p>You have seen how the pieces work together. Tell us which services, Tampa neighborhoods, or lead goals matter most, and we will outline where to focus first.</p>
         </div>
         <LocalSeoLeadForm
+          formSource="below_reviews"
           goalLabel="Where should we focus first?"
           goalPlaceholder="Share the services, Tampa neighborhoods, or lead goals that matter most."
           submitLabel="Plan My Next SEO Step"
@@ -476,7 +477,7 @@ export default function LocalSeoPage() {
           <h2>Get found in search. Become the answer.</h2>
           <p>Customers still use Google Search and Maps, but they also ask AI tools for recommendations, comparisons, and direct answers. GEO and AEO do not replace SEO. Clear technical structure, expert content, accurate business information, strong local authority, and trustworthy third-party signals give traditional and AI-driven systems better information to work with.</p>
           <p>We focus on durable search fundamentals and original business expertise, not unsupported AI-search shortcuts.</p>
-          <SiteLink className="button button-purple" href="/contact">Build Your Visibility Strategy</SiteLink>
+          <SiteLink className="button button-purple" href="#local-seo-next-step">Build Your Visibility Strategy</SiteLink>
         </div>
         <div className="lse-answer-panel" aria-label="How local search visibility supports AI answers">
           <p>One connected foundation</p>
@@ -500,7 +501,7 @@ export default function LocalSeoPage() {
           <p className="eyebrow">Why choose Velvet Ink Media</p>
           <h2>A Tampa SEO company that makes the work accountable.</h2>
           <p>Effective SEO services need more than a list of monthly tasks. We connect each recommendation to a search opportunity, document what changed, and measure whether stronger visibility is producing better customer actions and qualified leads.</p>
-          <SiteLink className="button button-purple" href="/contact">Discuss Your Tampa Market</SiteLink>
+          <SiteLink className="button button-purple" href="#local-seo-next-step">Discuss Your Tampa Market</SiteLink>
         </div>
         <div className="lse-partner-grid">
           <article><span>01</span><div><h3>Local market judgment</h3><p>Tampa neighborhoods, service areas, competition, and proximity create different opportunities. We prioritize the places and searches that match how the business actually operates.</p></div></article>
@@ -537,7 +538,7 @@ export default function LocalSeoPage() {
           <p>Search behavior, competition, proximity, and customer expectations can change from Downtown Tampa to South Tampa, Carrollwood, Brandon, or Riverview. We prioritize the communities tied to real customers and realistic service coverage.</p>
           <div className="lse-area-list" aria-label="Tampa area communities served">{serviceAreas.map((area) => <span key={area}>{area}</span>)}</div>
           <p className="lse-area-note">Serving an area does not automatically create Google Maps visibility there. Our strategy accounts for proximity and builds organic coverage without creating thin, duplicated city pages.</p>
-          <SiteLink className="capability-button" href="/contact">Talk With a Tampa Local SEO Specialist <ArrowIcon /></SiteLink>
+          <SiteLink className="capability-button" href="#local-seo-next-step">Talk With a Tampa Local SEO Specialist <ArrowIcon /></SiteLink>
         </div>
       </section>
 
@@ -567,7 +568,7 @@ export default function LocalSeoPage() {
         <div className="lse-buyer-grid">
           {buyerQuestions.map(([label, title, copy]) => <article key={label}><span>{label}</span><h3>{title}</h3><p>{copy}</p></article>)}
         </div>
-        <div className="lse-buyer-cta"><p>Need a scope built around your actual Tampa market and starting point?</p><SiteLink className="capability-button" href="/contact">Request a Local SEO Audit <ArrowIcon /></SiteLink></div>
+        <div className="lse-buyer-cta"><p>Need a scope built around your actual Tampa market and starting point?</p><SiteLink className="capability-button" href="#local-seo-next-step">Request a Local SEO Audit <ArrowIcon /></SiteLink></div>
       </section>
 
       <section className="lse-resources-section">

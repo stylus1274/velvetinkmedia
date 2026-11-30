@@ -10,6 +10,11 @@ const allowedServices = new Set([
   "Not sure yet",
 ]);
 
+const formSources = {
+  below_hero: "Local SEO page — below hero",
+  below_reviews: "Local SEO page — below reviews",
+} as const;
+
 const rateLimitWindowMs = 15 * 60 * 1000;
 const rateLimitMaximum = 5;
 const rateLimits = new Map<string, { count: number; resetAt: number }>();
@@ -20,6 +25,7 @@ type ContactPayload = {
   company?: unknown;
   website?: unknown;
   service?: unknown;
+  source?: unknown;
   projectDetails?: unknown;
   companyWebsite?: unknown;
   startedAt?: unknown;
@@ -132,6 +138,7 @@ export async function POST(request: NextRequest) {
   const company = cleanString(payload.company);
   const website = cleanString(payload.website);
   const service = cleanString(payload.service);
+  const source = cleanString(payload.source);
   const projectDetails = cleanString(payload.projectDetails);
 
   if (name.length < 2 || name.length > 100) {
@@ -152,6 +159,10 @@ export async function POST(request: NextRequest) {
 
   if (!allowedServices.has(service)) {
     return json("Please select a valid service.", 400);
+  }
+
+  if (source && !(source in formSources)) {
+    return json("The form source was not valid.", 400);
   }
 
   if (projectDetails.length < 10 || projectDetails.length > 5_000) {
@@ -176,6 +187,10 @@ export async function POST(request: NextRequest) {
   const safeCompany = escapeHtml(company || "Not provided");
   const safeWebsite = escapeHtml(website || "Not provided");
   const safeService = escapeHtml(service || "Not selected");
+  const sourceLabel = source
+    ? formSources[source as keyof typeof formSources]
+    : "General contact page";
+  const safeSource = escapeHtml(sourceLabel);
   const safeDetails = escapeHtml(projectDetails).replace(/\n/g, "<br />");
 
   const resendResponse = await fetch("https://api.resend.com/emails", {
@@ -188,13 +203,14 @@ export async function POST(request: NextRequest) {
       from,
       to: [to],
       reply_to: email,
-      subject: `New project inquiry from ${name}`,
+      subject: `New project inquiry from ${name} — ${sourceLabel}`,
       text: [
         `Name: ${name}`,
         `Email: ${email}`,
         `Company: ${company || "Not provided"}`,
         `Website: ${website || "Not provided"}`,
         `Service: ${service || "Not selected"}`,
+        `Form source: ${sourceLabel}`,
         "",
         "Project details:",
         projectDetails,
@@ -206,6 +222,7 @@ export async function POST(request: NextRequest) {
         <p><strong>Company:</strong> ${safeCompany}</p>
         <p><strong>Website:</strong> ${safeWebsite}</p>
         <p><strong>Service:</strong> ${safeService}</p>
+        <p><strong>Form source:</strong> ${safeSource}</p>
         <p><strong>Project details:</strong><br />${safeDetails}</p>
       `,
     }),

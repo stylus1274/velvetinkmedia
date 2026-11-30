@@ -3,17 +3,25 @@
 import { FormEvent, useEffect, useRef, useState } from "react";
 import SiteLink from "../components/SiteLink";
 
+declare global {
+  interface Window {
+    dataLayer: Array<Record<string, unknown>>;
+  }
+}
+
 type SubmissionState =
   | { type: "idle"; message: "" }
   | { type: "success" | "error"; message: string };
 
 type LocalSeoLeadFormProps = {
+  formSource: "below_hero" | "below_reviews";
   goalLabel?: string;
   goalPlaceholder?: string;
   submitLabel?: string;
 };
 
 export default function LocalSeoLeadForm({
+  formSource,
   goalLabel = "What would you like to improve?",
   goalPlaceholder = "Tell us about your visibility, rankings, leads, or Google Business Profile.",
   submitLabel = "Request a Local SEO Review",
@@ -47,6 +55,7 @@ export default function LocalSeoLeadForm({
           company: "",
           website: data.get("website"),
           service: "Local SEO",
+          source: formSource,
           projectDetails: data.get("projectDetails"),
           companyWebsite: data.get("companyWebsite"),
           startedAt: startedAt.current,
@@ -63,6 +72,13 @@ export default function LocalSeoLeadForm({
 
       form.reset();
       startedAt.current = Date.now();
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({
+        event: "generate_lead",
+        form_name: "local_seo_inquiry",
+        form_location: formSource,
+        service: "local_seo",
+      });
       setSubmission({
         type: "success",
         message: "Thanks. Your request was sent successfully. We will be in touch soon.",
