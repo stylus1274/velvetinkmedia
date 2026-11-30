@@ -125,16 +125,33 @@ export default function WebDesignPage() {
 
       <section className="lse-context wds-context" id="approach">
         <div className="lse-context-heading">
-          <p className="eyebrow">More than a visual refresh</p>
-          <h2>Your website is the center of your marketing system.</h2>
+          <p className="eyebrow">Tampa web design services</p>
+          <h2>Tampa web design services built around your business.</h2>
         </div>
         <div className="lse-context-copy">
           <p>
-            Search campaigns, Google Ads, social content, email, referrals, and
-            AI recommendations eventually send people somewhere. If the website
-            is slow, confusing, generic, or difficult to trust, every other
-            marketing investment has to work harder.
+            As a Tampa web design company, we connect strategy, custom design,
+            website development, and search foundations into one focused system.
+            The result is a faster, clearer website that supports your marketing
+            and helps qualified visitors take the next step.
           </p>
+          <div className="wds-tampa-service-grid">
+            <article>
+              <span>01</span>
+              <h3>Strategy &amp; UX</h3>
+              <p>We organize messaging, pages, and user journeys around what Tampa customers need to understand before they contact you.</p>
+            </article>
+            <article>
+              <span>02</span>
+              <h3>Custom Website Development</h3>
+              <p>Our Tampa website development work prioritizes responsive layouts, accessibility, speed, and a flexible foundation for growth.</p>
+            </article>
+            <article>
+              <span>03</span>
+              <h3>Search &amp; Conversion</h3>
+              <p>SEO structure, schema opportunities, analytics, forms, and focused calls to action help turn visibility into measurable leads.</p>
+            </article>
+          </div>
           <SiteLink className="capability-button" href="#deliverables">See What&apos;s Included <ArrowIcon /></SiteLink>
         </div>
       </section>

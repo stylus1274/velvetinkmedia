@@ -94,8 +94,16 @@
   text-align: center;
 }
 .wds-context .lse-context-heading { max-width: 1040px; margin: 0 auto; }
-.wds-context .lse-context-copy { max-width: 820px; margin: 0 auto; padding-top: 30px; }
+.wds-context .lse-context-copy { max-width: 1220px; margin: 0 auto; padding-top: 30px; }
+.wds-context .lse-context-copy > p { max-width: 860px; margin-right: auto; margin-left: auto; }
 .wds-context .lse-context-copy .capability-button { margin-right: auto; margin-left: auto; }
+.wds-tampa-service-grid { margin: 50px 0 38px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.wds-tampa-service-grid article { min-height: 280px; padding: 30px 26px; border: 1.5px solid var(--ink); border-radius: 18px; background: var(--white); box-shadow: 8px 8px 0 rgba(9,9,9,.09); }
+.wds-tampa-service-grid article:nth-child(2) { background: var(--purple-soft); }
+.wds-tampa-service-grid article:nth-child(3) { background: var(--lime-soft); }
+.wds-tampa-service-grid span { color: var(--purple-dark); font-size: 13px; font-weight: 900; }
+.wds-tampa-service-grid h3 { margin: 48px 0 16px; font-size: clamp(25px, 2vw, 34px); line-height: 1.04; letter-spacing: -.045em; }
+.wds-tampa-service-grid p { margin: 0; color: var(--muted); line-height: 1.58; }
 
 .wds-experience-section,
 .wds-foundation-section,
@@ -177,6 +185,9 @@
   .wds-choice-section { padding-left: 20px; padding-right: 20px; }
   .wds-experience-copy ul,
   .wds-choice-grid { grid-template-columns: 1fr; }
+  .wds-tampa-service-grid { grid-template-columns: 1fr; }
+  .wds-tampa-service-grid article { min-height: auto; }
+  .wds-tampa-service-grid h3 { margin-top: 28px; }
   .wds-choice-grid article { min-height: 430px; }
 }
 
