@@ -59,6 +59,8 @@
 .wds-browser-chrome span { width: 9px; height: 9px; border-radius: 50%; background: var(--ink); }
 .wds-browser-chrome b { margin-left: auto; margin-right: auto; color: var(--muted); font-size: 10px; letter-spacing: .04em; }
 .wds-browser-page { height: calc(100% - 48px); padding: 28px; background: linear-gradient(135deg, #fdfbf7 0 55%, var(--blue-soft) 55% 100%); }
+.wds-browser-page-client { padding: 0; position: relative; background: #fff; }
+.wds-browser-page-client img { object-fit: cover; object-position: top left; }
 .wds-browser-nav { display: flex; align-items: center; gap: 12px; }
 .wds-browser-nav strong { width: 32px; height: 32px; display: grid; place-items: center; margin-right: auto; border-radius: 50%; background: var(--purple); }
 .wds-browser-nav i { width: 35px; height: 5px; border-radius: 5px; background: rgba(9,9,9,.25); }

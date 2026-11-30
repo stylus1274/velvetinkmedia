@@ -1,3 +1,4 @@
+import Image from "next/image";
 import SiteHeader from "../components/SiteHeader";
 import SiteFooter from "../components/SiteFooter";
 import SiteLink from "../components/SiteLink";
@@ -99,18 +100,18 @@ export default function WebDesignPage() {
           </ul>
         </div>
 
-        <div className="wds-hero-visual" aria-label="Responsive website design interface">
+        <div className="wds-hero-visual" aria-label="Responsive website design interface featuring Citrus Demolition">
           <div className="wds-grid" aria-hidden="true" />
           <div className="wds-browser">
-            <div className="wds-browser-chrome"><span /><span /><span /><b>velvetinkmedia.com</b></div>
-            <div className="wds-browser-page">
-              <div className="wds-browser-nav"><strong>V</strong><i /><i /><i /></div>
-              <div className="wds-browser-content">
-                <p>Clear message. Stronger next step.</p>
-                <div className="wds-browser-title"><i /><i /><i /></div>
-                <span>Start a Project</span>
-              </div>
-              <div className="wds-browser-cards"><i /><i /><i /></div>
+            <div className="wds-browser-chrome"><span /><span /><span /><b>citrusdemolition.com</b></div>
+            <div className="wds-browser-page wds-browser-page-client">
+              <Image
+                src="/work/citrus-demolition-homepage.webp"
+                alt="Citrus Demolition and Land Clearing website designed by Velvet Ink Media"
+                fill
+                sizes="(max-width: 760px) 90vw, (max-width: 1160px) 75vw, 48vw"
+                priority
+              />
             </div>
           </div>
           <div className="wds-mobile-frame">
