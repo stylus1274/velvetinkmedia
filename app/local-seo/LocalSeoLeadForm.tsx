@@ -6,6 +6,11 @@ import SiteLink from "../components/SiteLink";
 declare global {
   interface Window {
     dataLayer?: Array<Record<string, unknown>>;
+    gtag?: (
+      command: "event",
+      eventName: string,
+      parameters: Record<string, string>,
+    ) => void;
   }
 }
 
@@ -72,12 +77,19 @@ export default function LocalSeoLeadForm({
 
       form.reset();
       startedAt.current = Date.now();
-      window.dataLayer?.push({
-        event: "generate_lead",
+      const trackingParameters = {
         form_name: "local_seo_inquiry",
         form_location: formSource,
         service: "local_seo",
-      });
+      };
+      if (window.gtag) {
+        window.gtag("event", "generate_lead", trackingParameters);
+      } else {
+        window.dataLayer?.push({
+          event: "generate_lead",
+          ...trackingParameters,
+        });
+      }
       setSubmission({
         type: "success",
         message: "Thanks. Your request was sent successfully. We will be in touch soon.",
