@@ -89,6 +89,14 @@
 
 .wds-deliverables { background-color: var(--paper); }
 
+.lse-context.wds-context {
+  display: block;
+  text-align: center;
+}
+.wds-context .lse-context-heading { max-width: 1040px; margin: 0 auto; }
+.wds-context .lse-context-copy { max-width: 820px; margin: 0 auto; padding-top: 30px; }
+.wds-context .lse-context-copy .capability-button { margin-right: auto; margin-left: auto; }
+
 .wds-experience-section,
 .wds-foundation-section,
 .wds-choice-section {
