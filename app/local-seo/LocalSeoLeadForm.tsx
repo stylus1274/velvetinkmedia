@@ -5,7 +5,7 @@ import SiteLink from "../components/SiteLink";
 
 declare global {
   interface Window {
-    dataLayer: Array<Record<string, unknown>>;
+    dataLayer?: Array<Record<string, unknown>>;
   }
 }
 
@@ -72,8 +72,7 @@ export default function LocalSeoLeadForm({
 
       form.reset();
       startedAt.current = Date.now();
-      window.dataLayer = window.dataLayer || [];
-      window.dataLayer.push({
+      window.dataLayer?.push({
         event: "generate_lead",
         form_name: "local_seo_inquiry",
         form_location: formSource,
