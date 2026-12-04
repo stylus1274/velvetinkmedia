@@ -156,7 +156,10 @@ export default function WorkPage() {
           <article><span>03</span><h3>Conversion</h3><p>Does the experience make the next useful action obvious and easy?</p></article>
           <article><span>04</span><h3>Measurement</h3><p>Can the team see which work contributes to qualified leads and growth?</p></article>
         </div>
-        <SiteLink className="button button-purple" href="/contact">Discuss Your Project <ArrowIcon /></SiteLink>
+        <div className="hero-actions">
+          <SiteLink className="button button-purple" href="/contact">Discuss Your Project <ArrowIcon /></SiteLink>
+          <SiteLink className="button button-outline" href="/web-design">Explore Tampa Web Design</SiteLink>
+        </div>
       </section>
 
       <SiteFooter variant="work" />

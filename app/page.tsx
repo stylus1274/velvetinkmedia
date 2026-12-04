@@ -909,8 +909,9 @@ export default function Home() {
           <p>
             Velvet Ink Media is a Tampa-based digital marketing agency built
             for businesses that want practical strategy and dependable
-            execution. We connect local SEO, web design, paid media, content,
-            and brand support so every channel works toward the same goal.
+            execution. We connect local SEO, <SiteLink href="/web-design">Tampa web design</SiteLink>,
+            paid media, content, and brand support so every channel works toward
+            the same goal.
           </p>
           <p>
             You get honest priorities, clear communication, and work shaped

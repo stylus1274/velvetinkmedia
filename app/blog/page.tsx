@@ -6,6 +6,17 @@ import SiteLink from "../components/SiteLink";
 
 const articles = [
   {
+    category: "Web Design",
+    date: "December 4, 2026",
+    readTime: "11 min read",
+    title: "How to Choose a Web Designer in Tampa: 10 Questions to Ask",
+    excerpt: "Compare web design partners by their strategy, process, SEO foundations, ownership terms, support, and connection to real business goals.",
+    image: "/work/citrus-demolition-homepage.webp",
+    alt: "Responsive service-business website created for a Florida client",
+    accent: "peach",
+    href: "/blog/how-to-choose-a-web-designer-in-tampa",
+  },
+  {
     category: "Local Rankings",
     date: "October 26, 2026",
     readTime: "12 min read",

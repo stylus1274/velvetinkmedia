@@ -198,12 +198,31 @@
 
 .wds-fit-section { background: var(--white); }
 
+.wds-designer-section {
+  padding: clamp(92px, 10vw, 154px) clamp(24px, 7vw, 112px);
+  display: grid;
+  grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
+  align-items: start;
+  gap: clamp(54px, 8vw, 130px);
+  background: var(--purple-soft);
+}
+.wds-designer-heading { position: sticky; top: 36px; }
+.wds-designer-heading h2 { max-width: 750px; margin: 0; font-size: clamp(50px, 5.5vw, 88px); font-weight: 900; line-height: .97; letter-spacing: -.065em; }
+.wds-designer-heading > p:not(.eyebrow) { max-width: 690px; margin: 28px 0 32px; color: var(--muted); line-height: 1.65; }
+.wds-designer-grid { border-top: 2px solid var(--ink); }
+.wds-designer-grid article { padding: 30px 0; display: grid; grid-template-columns: 50px minmax(180px, .72fr) minmax(0, 1fr); gap: 24px; align-items: start; border-bottom: 1.5px solid var(--ink); }
+.wds-designer-grid article > span { padding-top: 5px; color: var(--purple-dark); font-size: 13px; font-weight: 900; }
+.wds-designer-grid h3 { margin: 0; font-size: clamp(24px, 2.2vw, 34px); line-height: 1.04; letter-spacing: -.045em; }
+.wds-designer-grid p { margin: 0; color: var(--muted); line-height: 1.6; }
+
 @media (max-width: 1160px) {
   .wds-hero { grid-template-columns: 1fr; }
   .wds-hero-visual { width: 100%; max-width: 820px; margin: 0 auto; }
   .wds-experience-section,
   .wds-foundation-section,
-  .wds-choice-section { grid-template-columns: 1fr; }
+  .wds-choice-section,
+  .wds-designer-section { grid-template-columns: 1fr; }
+  .wds-designer-heading { position: static; }
   .wds-flow-board,
   .wds-foundation-stack { width: 100%; max-width: 760px; }
   .wds-proof-card-featured { grid-template-columns: 1fr; }
@@ -221,7 +240,8 @@
   .wds-performance-card { width: 170px; left: 0; bottom: 2%; }
   .wds-experience-section,
   .wds-foundation-section,
-  .wds-choice-section { padding-left: 20px; padding-right: 20px; }
+  .wds-choice-section,
+  .wds-designer-section { padding-left: 20px; padding-right: 20px; }
   .wds-experience-copy ul,
   .wds-choice-grid { grid-template-columns: 1fr; }
   .wds-tampa-service-grid { grid-template-columns: 1fr; }
@@ -237,6 +257,8 @@
   .wds-proof-hjs-page h4, .wds-proof-mobility-page h4 { font-size: 42px; }
   .wds-proof-mobility-page > div { grid-template-columns: 1fr; }
   .wds-proof-actions { display: grid; }
+  .wds-designer-grid article { grid-template-columns: 38px 1fr; gap: 12px 16px; }
+  .wds-designer-grid article > span { grid-row: 1 / 3; }
 }
 
 @media (prefers-reduced-motion: reduce) {

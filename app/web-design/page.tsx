@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import SiteHeader from "../components/SiteHeader";
 import SiteFooter from "../components/SiteFooter";
@@ -62,11 +63,124 @@ const audiences = [
   "Teams that need SEO and marketing built into the site",
 ];
 
-export const metadata = {
+const selectionCriteria = [
+  {
+    title: "Starts with business goals",
+    copy: "A good web designer should ask about customers, services, sales goals, and the actions the website needs to support before discussing colors or layouts.",
+  },
+  {
+    title: "Shows relevant, real work",
+    copy: "Review live examples for clear messaging, mobile usability, service pathways, and calls to action—not just polished screenshots in a portfolio.",
+  },
+  {
+    title: "Connects design and search",
+    copy: "The sitemap, content hierarchy, performance, metadata, schema, and internal links should be planned with the design instead of added after launch.",
+  },
+  {
+    title: "Defines scope and ownership",
+    copy: "You should understand what is included, who supplies content, how feedback works, who owns the finished site, and what support is available after launch.",
+  },
+];
+
+const faqs = [
+  {
+    question: "How much does a Tampa web designer cost?",
+    answer: "Website pricing depends on the number of pages, content needs, custom functionality, integrations, design complexity, and the condition of the current site. We define the business goals and scope first, then provide a clear project estimate rather than forcing every company into the same package.",
+  },
+  {
+    question: "What should I look for when hiring a web designer in Tampa?",
+    answer: "Look for a partner who can explain how strategy, content, user experience, mobile performance, search foundations, conversion paths, and measurement fit together. Review real work, ask what is included in the scope, confirm who owns the finished website, and understand how support works after launch.",
+  },
+  {
+    question: "Do you create custom websites or use templates?",
+    answer: "We shape the website around the business, audience, content, and conversion goals. The underlying technology can vary, but the structure, messaging, visual system, and customer paths should not feel like a generic template with a logo added to it.",
+  },
+  {
+    question: "Is SEO included in a web design project?",
+    answer: "Every build considers site architecture, headings, metadata, performance, mobile usability, crawlability, internal linking, and schema opportunities. Ongoing SEO strategy, content production, and authority building can be added when the business needs continued search growth after launch.",
+  },
+  {
+    question: "How long does a website project take?",
+    answer: "Timing depends on page count, content readiness, functionality, integrations, and feedback speed. Most business websites require several weeks, while larger or more complex projects need a longer schedule. We establish milestones and responsibilities before the project begins.",
+  },
+  {
+    question: "Can you help with website copy, hosting, and maintenance?",
+    answer: "Yes. Content strategy and copywriting can be included so the message and design develop together. Hosting, updates, maintenance, troubleshooting, and ongoing improvements can also be included after launch.",
+  },
+];
+
+export const metadata: Metadata = {
   title: "Tampa Web Design Company | Custom Websites | Velvet Ink Media",
   description:
     "Custom Tampa web design and website development focused on UX, search visibility, performance, and generating qualified leads.",
   alternates: { canonical: "https://velvetinkmedia.com/web-design" },
+};
+
+const structuredData = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://velvetinkmedia.com/#website",
+      url: "https://velvetinkmedia.com/",
+      name: "Velvet Ink Media",
+      publisher: { "@id": "https://velvetinkmedia.com/#organization" },
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://velvetinkmedia.com/#organization",
+      name: "Velvet Ink Media",
+      url: "https://velvetinkmedia.com/",
+      telephone: "+1-813-797-5515",
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: "1101 E Cumberland Ave #201H",
+        addressLocality: "Tampa",
+        addressRegion: "FL",
+        postalCode: "33602",
+        addressCountry: "US",
+      },
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://velvetinkmedia.com/web-design#page",
+      url: "https://velvetinkmedia.com/web-design",
+      name: "Tampa Web Design Company | Custom Websites | Velvet Ink Media",
+      description: metadata.description,
+      about: { "@id": "https://velvetinkmedia.com/web-design#service" },
+      isPartOf: { "@id": "https://velvetinkmedia.com/#website" },
+    },
+    {
+      "@type": "Service",
+      "@id": "https://velvetinkmedia.com/web-design#service",
+      name: "Tampa Web Design and Website Development",
+      serviceType: "Web design and website development",
+      url: "https://velvetinkmedia.com/web-design",
+      provider: { "@id": "https://velvetinkmedia.com/#organization" },
+      areaServed: {
+        "@type": "City",
+        name: "Tampa",
+        containedInPlace: { "@type": "State", name: "Florida" },
+      },
+      description: metadata.description,
+    },
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://velvetinkmedia.com/" },
+        { "@type": "ListItem", position: 2, name: "Web Design", item: "https://velvetinkmedia.com/web-design" },
+      ],
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://velvetinkmedia.com/web-design#faq",
+      mainEntity: faqs.map((faq) => ({
+        "@type": "Question",
+        name: faq.question,
+        acceptedAnswer: { "@type": "Answer", text: faq.answer },
+      })),
+    },
+  ],
 };
 
 function ArrowIcon() {
@@ -108,6 +222,7 @@ function MobilityProofVisual() {
 export default function WebDesignPage() {
   return (
     <main className="web-design-page">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }} />
       <SiteHeader current="web-design" />
 
       <section className="wds-hero">
@@ -315,6 +430,24 @@ export default function WebDesignPage() {
         </div>
       </section>
 
+      <section className="wds-designer-section" aria-labelledby="wds-designer-heading">
+        <div className="wds-designer-heading">
+          <p className="eyebrow">Choosing the right partner</p>
+          <h2 id="wds-designer-heading">What to look for in a Tampa web designer.</h2>
+          <p>A strong portfolio matters, but the working relationship and decision process matter just as much. Use these questions to compare potential partners on substance instead of style alone.</p>
+          <SiteLink className="button button-purple" href="/blog/how-to-choose-a-web-designer-in-tampa">Read the Tampa Web Designer Guide</SiteLink>
+        </div>
+        <div className="wds-designer-grid">
+          {selectionCriteria.map((item, index) => (
+            <article key={item.title}>
+              <span>0{index + 1}</span>
+              <h3>{item.title}</h3>
+              <p>{item.copy}</p>
+            </article>
+          ))}
+        </div>
+      </section>
+
       <section className="lse-fit-section wds-fit-section">
         <div className="lse-fit-copy">
           <p className="eyebrow">Who we help</p>
@@ -325,13 +458,9 @@ export default function WebDesignPage() {
       </section>
 
       <section className="lse-faq wds-faq">
-        <div className="lse-faq-heading"><p className="eyebrow">Frequently asked questions</p><h2>What businesses ask before starting a website project.</h2></div>
+        <div className="lse-faq-heading"><p className="eyebrow">Tampa web design FAQs</p><h2>What businesses ask before hiring a web designer.</h2></div>
         <div className="lse-faq-list">
-          <details><summary>How long does a website project take?<span>+</span></summary><p>Timing depends on page count, content readiness, functionality, and feedback speed. Most business websites require several weeks, while larger or more complex projects need a longer schedule.</p></details>
-          <details><summary>What platforms do you build websites on?<span>+</span></summary><p>We recommend the platform and technology based on the business&apos;s goals, content needs, functionality, integrations, budget, and plans for growth. The right foundation should be manageable, flexible, and able to support the strategy long after launch.</p></details>
-          <details><summary>Will the website be optimized for SEO?<span>+</span></summary><p>Yes. Site architecture, heading structure, metadata, performance, mobile usability, schema opportunities, and crawlability are considered during the build. Ongoing SEO strategy is available separately.</p></details>
-          <details><summary>Can you help with website copy?<span>+</span></summary><p>Yes. Content strategy and copywriting can be included so the design and message are developed together instead of forcing weak content into finished layouts.</p></details>
-          <details><summary>Can you host and maintain the website?<span>+</span></summary><p>Yes. Hosting, updates, maintenance, troubleshooting, and ongoing improvements can be included after launch.</p></details>
+          {faqs.map((faq) => <details key={faq.question}><summary>{faq.question}<span aria-hidden="true">+</span></summary><p>{faq.answer}</p></details>)}
         </div>
       </section>
 
