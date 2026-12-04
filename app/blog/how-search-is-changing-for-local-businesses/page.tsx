@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     url: "https://velvetinkmedia.com/blog/how-search-is-changing-for-local-businesses",
     type: "article",
     publishedTime: "2026-08-02",
-    modifiedTime: "2026-10-26",
+    modifiedTime: "2026-12-04",
     images: [{
       url: "https://velvetinkmedia.com/insights/how-search-is-changing-local-businesses.webp",
       width: 1536,
@@ -41,7 +41,7 @@ const structuredData = {
   headline: "How Search Is Changing for Local Businesses",
   description: "How SEO, GEO, and AEO work together and what local businesses should prioritize as customers increasingly use AI-generated answers.",
   datePublished: "2026-08-02",
-  dateModified: "2026-10-26",
+  dateModified: "2026-12-04",
   image: "https://velvetinkmedia.com/insights/how-search-is-changing-local-businesses.webp",
   author: {
     "@type": "Person",
@@ -139,7 +139,7 @@ export default function SearchArticlePage() {
             <h2>What worked before still matters.</h2>
             <p>The businesses most prepared for AI-assisted discovery are often the businesses already doing the fundamentals well.</p>
             <ul className="article-check-list">
-              <li><strong>A fast, technically sound website</strong><span>Pages need to load, render, and communicate clearly across devices.</span></li>
+              <li><strong>A fast, technically sound website</strong><span>Pages need to load, render, and communicate clearly across devices. Our <SiteLink href="/web-design">Tampa web design approach</SiteLink> connects those technical fundamentals with message clarity and conversion paths.</span></li>
               <li><strong>Clear service and location information</strong><span>Customers and search systems should understand what you do and where you do it.</span></li>
               <li><strong>Useful first-hand expertise</strong><span>Specific experience, examples, original insights, and proof make content more credible.</span></li>
               <li><strong>Local authority signals</strong><span>Reviews, citations, community relevance, links, and consistent business information reinforce trust.</span></li>

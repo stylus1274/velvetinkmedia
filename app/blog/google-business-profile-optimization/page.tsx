@@ -43,7 +43,7 @@ const structuredData = {
         "A practical guide to making a Google Business Profile accurate, useful, and easier for local customers to choose.",
       image: "https://velvetinkmedia.com/insights/google-business-profile-optimization-featured.png",
       datePublished: "2026-08-27",
-      dateModified: "2026-08-27",
+      dateModified: "2026-12-04",
       author: { "@type": "Person", name: "Charlie Boudreau" },
       publisher: {
         "@type": "Organization",
@@ -225,7 +225,7 @@ export default function GoogleBusinessProfileOptimizationPage() {
               <span>Important distinction</span>
               <p>A complete profile cannot compensate for a slow, confusing, or generic website. Likewise, a strong website is harder to use when the profile points customers to outdated details or the wrong page.</p>
             </aside>
-            <p>This is why profile work belongs inside a connected <SiteLink href="/services">marketing system</SiteLink>. The listing, website, content, reviews, and measurement should reinforce the same customer promise instead of giving conflicting directions.</p>
+            <p>This is why profile work belongs inside a connected <SiteLink href="/services">marketing system</SiteLink>. The listing, website, content, reviews, and measurement should reinforce the same customer promise instead of giving conflicting directions. Our <SiteLink href="/web-design">Tampa web design services</SiteLink> focus on building that clearer path from local discovery to a qualified inquiry.</p>
           </section>
 
           <section id="measure">

@@ -43,7 +43,7 @@ const structuredData = {
         "A practical framework for choosing between SEO, Google Ads, or a combined search strategy based on business goals, timing, demand, conversion readiness, and measurement.",
       image: "https://velvetinkmedia.com/insights/seo-vs-google-ads.webp",
       datePublished: "2026-08-27",
-      dateModified: "2026-08-27",
+      dateModified: "2026-12-04",
       author: { "@type": "Person", name: "Charlie Boudreau" },
       publisher: {
         "@type": "Organization",
@@ -188,7 +188,7 @@ export default function SeoVsGoogleAdsPage() {
             <h2>Start with SEO when the foundation is the constraint.</h2>
             <p>SEO is usually the better first move when the business has a weak, unclear, or incomplete website and expects customers to keep searching for the same services over time. The work improves assets the business owns: service pages, technical health, internal navigation, content, proof, and conversion paths.</p>
             <div className="local-guide-steps local-metric-list">
-              <section><span className="local-step-number">01</span><h3>The site does not explain the offer clearly</h3><p>If the homepage, service pages, or location information leave a customer uncertain about what the business does, paid traffic will only expose the problem faster. Start by clarifying the message, customer fit, proof, process, and next step.</p></section>
+              <section><span className="local-step-number">01</span><h3>The site does not explain the offer clearly</h3><p>If the homepage, service pages, or location information leave a customer uncertain about what the business does, paid traffic will only expose the problem faster. Start by clarifying the message, customer fit, proof, process, and next step. Our <SiteLink href="/web-design">Tampa web design services</SiteLink> show how those pieces can work together before more traffic is added.</p></section>
               <section><span className="local-step-number">02</span><h3>The business needs durable search assets</h3><p>When customers ask recurring questions, a useful content and service-page system can keep earning attention beyond a single campaign. Our <SiteLink href="/blog/local-seo-domination-step-by-step-strategy">Local SEO Domination guide</SiteLink> shows how website, profile, content, authority, and measurement support one another.</p></section>
               <section><span className="local-step-number">03</span><h3>The conversion path needs work first</h3><p>Calls, forms, bookings, and sales conversations improve when the visitor can understand the offer and trust the next step. Make those paths work before using an ad budget to send more people into confusion.</p></section>
             </div>

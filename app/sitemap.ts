@@ -10,7 +10,7 @@ const routes = [
   { path: "/local-seo", lastModified: "2026-10-26" },
   { path: "/geo-aeo", lastModified: "2026-10-26" },
   { path: "/paid-media", lastModified: "2026-08-17" },
-  { path: "/content-marketing", lastModified: "2026-08-17" },
+  { path: "/content-marketing", lastModified: "2026-12-04" },
   { path: "/social-media", lastModified: "2026-08-17" },
   { path: "/about-us", lastModified: "2026-08-17" },
   { path: "/work", lastModified: "2026-12-04" },
@@ -23,13 +23,13 @@ const routes = [
   },
   {
     path: "/blog/how-search-is-changing-for-local-businesses",
-    lastModified: "2026-10-26",
+    lastModified: "2026-12-04",
   },
   {
     path: "/blog/google-business-profile-optimization",
-    lastModified: "2026-10-26",
+    lastModified: "2026-12-04",
   },
-  { path: "/blog/seo-vs-google-ads", lastModified: "2026-08-27" },
+  { path: "/blog/seo-vs-google-ads", lastModified: "2026-12-04" },
   {
     path: "/blog/how-to-measure-local-seo-success",
     lastModified: "2026-10-26",
