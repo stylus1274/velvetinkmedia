@@ -235,7 +235,7 @@ export default function SeoVsGoogleAdsPage() {
           <section id="checklist" className="article-conclusion">
             <h2>Choose the channel that solves the next real problem.</h2>
             <p>SEO is not “free traffic,” and Google Ads is not a shortcut around a weak strategy. Both need a clear offer, useful page, credible proof, reliable operations, and a way to measure what happens after the visit.</p>
-            <p>Start with the constraint that is limiting growth now. Build the website and organic foundation when clarity and durability are the priority. Use paid search when a focused, accountable test of demand is needed. Combine them when the learning from one channel makes the other more effective.</p>
+            <p>Start with the constraint that is limiting growth now. Build the website and organic foundation when clarity and durability are the priority. Use paid search when a focused, accountable test of demand is needed. If that is the right starting point, explore our <SiteLink href="/paid-media">Tampa PPC and Google Ads management services</SiteLink>. Combine the channels when the learning from one makes the other more effective.</p>
           </section>
 
           <aside className="article-source-note">

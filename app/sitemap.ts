@@ -9,7 +9,7 @@ const routes = [
   { path: "/web-design-promo", lastModified: "2026-09-18" },
   { path: "/local-seo", lastModified: "2026-10-26" },
   { path: "/geo-aeo", lastModified: "2026-10-26" },
-  { path: "/paid-media", lastModified: "2026-08-17" },
+  { path: "/paid-media", lastModified: "2026-12-11" },
   { path: "/content-marketing", lastModified: "2026-12-04" },
   { path: "/social-media", lastModified: "2026-08-17" },
   { path: "/about-us", lastModified: "2026-08-17" },
@@ -30,7 +30,7 @@ const routes = [
     path: "/blog/google-business-profile-optimization",
     lastModified: "2026-12-04",
   },
-  { path: "/blog/seo-vs-google-ads", lastModified: "2026-12-04" },
+  { path: "/blog/seo-vs-google-ads", lastModified: "2026-12-11" },
   {
     path: "/blog/how-to-measure-local-seo-success",
     lastModified: "2026-10-26",

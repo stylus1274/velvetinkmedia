@@ -57,6 +57,10 @@ const process = [
 
 const faqs = [
   {
+    question: "What does a Tampa PPC agency manage?",
+    answer: "A PPC agency should manage more than bids and ad copy. The work can include search-demand research, campaign and ad-group structure, negative keywords, geographic targeting, budgets, bidding, creative, landing pages, conversion tracking, reporting, and ongoing optimization based on lead quality. The exact scope should match the business goal and the channels being used.",
+  },
+  {
     question: "How much should a Tampa business spend on Google Ads?",
     answer: "The right budget depends on search volume, cost per click, competition, service value, close rate, and how many qualified leads the business can handle. We estimate what the market can support before recommending a starting budget. A smaller focused campaign is usually better than spreading a limited budget across too many services and locations.",
   },
@@ -99,14 +103,14 @@ const faqs = [
 ];
 
 export const metadata: Metadata = {
-  title: "Google Ads & Paid Media Services Tampa | Velvet Ink Media",
+  title: "Tampa PPC Agency | Google Ads Management | Velvet Ink Media",
   description:
-    "Generate qualified leads with Tampa Google Ads and paid media management covering search, paid social, landing pages, tracking and optimization.",
+    "Tampa PPC agency providing Google Ads management, paid social, landing pages, conversion tracking, and campaign optimization around qualified leads.",
   alternates: {
     canonical: "https://velvetinkmedia.com/paid-media",
   },
   openGraph: {
-    title: "Paid Media & Google Ads Management in Tampa",
+    title: "Tampa PPC Agency & Google Ads Management",
     description:
       "Focused advertising campaigns built around qualified leads, clean measurement, and accountable growth.",
     url: "https://velvetinkmedia.com/paid-media",
@@ -121,8 +125,8 @@ const structuredData = {
     {
       "@type": "Service",
       "@id": "https://velvetinkmedia.com/paid-media#service",
-      name: "Paid Media and Google Ads Management",
-      serviceType: "Paid media management",
+      name: "Tampa PPC Agency and Google Ads Management",
+      serviceType: ["PPC management", "Google Ads management", "Paid media management"],
       url: "https://velvetinkmedia.com/paid-media",
       provider: {
         "@type": "ProfessionalService",
@@ -143,7 +147,7 @@ const structuredData = {
         { "@type": "AdministrativeArea", name: "Tampa Bay" },
         { "@type": "State", name: "Florida" },
       ],
-      description: "Paid media services for Tampa businesses including Google Search Ads, paid social, remarketing, landing pages, conversion tracking, and campaign optimization.",
+      description: "Tampa PPC and paid media services including Google Search Ads, paid social, remarketing, landing pages, conversion tracking, and campaign optimization.",
     },
     {
       "@type": "BreadcrumbList",
@@ -163,31 +167,23 @@ const structuredData = {
   ],
 };
 
-function ArrowIcon() {
-  return (
-    <svg aria-hidden="true" viewBox="0 0 44 20">
-      <path d="M1 10h39M32 2l8 8-8 8" />
-    </svg>
-  );
-}
-
 function SearchAdGraphic() {
   return (
     <div className="pms-ad-stage" aria-label="Paid search campaign interface">
       <div className="pms-grid" aria-hidden="true" />
       <div className="pms-search-window">
         <div className="pms-window-chrome"><span /><span /><span /><b>Search campaign</b></div>
-        <div className="pms-search-bar"><i aria-hidden="true" /><strong>marketing agency tampa</strong><span>Search</span></div>
+        <div className="pms-search-bar"><i aria-hidden="true" /><strong>ppc agency tampa</strong><span>Search</span></div>
         <article className="pms-search-ad">
           <div className="pms-ad-brand"><b>V</b><span><strong>Velvet Ink Media</strong><small>velvetinkmedia.com</small></span></div>
           <p>Sponsored</p>
-          <h3>Tampa Digital Marketing That Drives Qualified Leads</h3>
-          <div>Focused local SEO, paid media, and web design built around measurable growth.</div>
-          <ul><li>Local SEO Services</li><li>Google Ads Management</li><li>Web Design</li></ul>
+          <h3>Tampa PPC Management for Qualified Leads</h3>
+          <div>Focused Google Ads campaigns, landing pages, and conversion tracking built around meaningful actions.</div>
+          <ul><li>Google Search Ads</li><li>Landing Pages</li><li>Conversion Tracking</li></ul>
         </article>
       </div>
-      <div className="pms-roas-card"><small>Return on ad spend</small><strong>4.2x</strong><span>↑ 18% this month</span><div><i /><i /><i /><i /><i /></div></div>
-      <div className="pms-lead-card"><span>Qualified leads</span><strong>+31%</strong><div><i /><i /><i /><i /></div></div>
+      <div className="pms-roas-card"><small>Campaign accountability</small><strong>ROAS</strong><span>Connected to qualified leads</span><div><i /><i /><i /><i /><i /></div></div>
+      <div className="pms-lead-card"><span>Lead quality</span><strong>Tracked</strong><div><i /><i /><i /><i /></div></div>
       <div className="pms-target-card" aria-hidden="true"><span /><span /><span /><b>813</b></div>
     </div>
   );
@@ -201,9 +197,9 @@ export default function PaidMediaPage() {
 
       <section className="pms-hero">
         <div className="pms-hero-copy">
-          <p className="eyebrow">Paid media services for Tampa businesses</p>
-          <h1>Turn ad spend into <span>qualified demand.</span></h1>
-          <p className="pms-lead">We build and manage paid search and social campaigns around the customers, services, locations, and conversion actions that matter most to your business.</p>
+          <p className="eyebrow">Tampa PPC agency · Google Ads management</p>
+          <h1>Tampa PPC management built around <span>qualified demand.</span></h1>
+          <p className="pms-lead">We build and manage Google Ads, paid search, and paid social campaigns around the customers, services, Tampa Bay locations, and conversion actions that matter most to your business.</p>
           <div className="hero-actions"><SiteLink className="button button-purple" href="/contact">Request a Campaign Review</SiteLink><SiteLink className="button button-outline" href="#services">Explore Paid Media Services</SiteLink></div>
           <ul className="pms-hero-points" aria-label="Paid media benefits"><li>Intent-focused targeting</li><li>Clean conversion tracking</li><li>Lead-quality optimization</li></ul>
         </div>
@@ -211,12 +207,12 @@ export default function PaidMediaPage() {
       </section>
 
       <section className="pms-context-section">
-        <div><p className="eyebrow">Paid media with a business purpose</p><h2>Clicks are an expense. Qualified opportunities create value.</h2></div>
-        <div className="pms-context-copy"><p>Paid media can produce fast visibility, but speed without strategy burns through budget. A useful campaign connects customer intent, targeting, ad messaging, landing-page experience, tracking, and sales feedback.</p><p>We manage the entire path so performance is judged by what happens after the click, not by a dashboard full of impressive-looking activity.</p><SiteLink className="capability-button" href="#campaign-system">See the Campaign System <ArrowIcon /></SiteLink></div>
+        <div><p className="eyebrow">Paid media with a business purpose</p><h2>A Tampa PPC agency should manage the whole conversion path.</h2></div>
+        <div className="pms-context-copy"><p>Paid media can produce fast visibility, but speed without strategy burns through budget. A useful campaign connects customer intent, targeting, ad messaging, landing-page experience, tracking, and sales feedback.</p><p>We manage the entire path so performance is judged by what happens after the click, not by a dashboard full of impressive-looking activity.</p><SiteLink className="capability-button" href="#campaign-system">See the Campaign System</SiteLink></div>
       </section>
 
       <section className="pms-services-section" id="services">
-        <div className="pms-section-heading"><div><p className="eyebrow">Paid media management services</p><h2>Strategy, campaigns, creative, and measurement connected.</h2></div><p>The strongest channel depends on how customers discover the offer, how quickly they need it, and what must happen before they are ready to convert.</p></div>
+        <div className="pms-section-heading"><div><p className="eyebrow">Tampa PPC and paid media management services</p><h2>Strategy, campaigns, creative, and measurement connected.</h2></div><p>The strongest channel depends on how customers discover the offer, how quickly they need it, and what must happen before they are ready to convert.</p></div>
         <div className="pms-service-grid">{services.map((service) => <article className={`pms-service-card ${service.accent}`} key={service.number}><div className="pms-service-top"><span>{service.number}</span><i /></div><h3>{service.title}</h3><p>{service.copy}</p><ul>{service.tags.map((tag) => <li key={tag}>{tag}</li>)}</ul></article>)}</div>
       </section>
 
@@ -235,19 +231,19 @@ export default function PaidMediaPage() {
 
       <section className="pms-search-section">
         <div className="pms-search-visual" aria-label="Google Ads campaign structure">
-          <div className="pms-campaign-header"><span>Google Ads</span><strong>Campaign overview</strong><b>Last 30 days</b></div>
-          <div className="pms-campaign-metrics"><article><small>Conversions</small><strong>48</strong><span>+23%</span></article><article><small>Cost / lead</small><strong>$62</strong><span>−14%</span></article><article><small>Conversion rate</small><strong>8.7%</strong><span>+1.6%</span></article></div>
+          <div className="pms-campaign-header"><span>Google Ads</span><strong>Campaign framework</strong><b>Illustrative view</b></div>
+          <div className="pms-campaign-metrics"><article><small>Conversions</small><strong>Tracked</strong><span>by campaign</span></article><article><small>Cost per lead</small><strong>Reviewed</strong><span>with lead quality</span></article><article><small>Sales outcomes</small><strong>Connected</strong><span>when systems allow</span></article></div>
           <div className="pms-campaign-chart"><span>Qualified lead trend</span><div>{[30,42,37,54,49,67,62,76,83,91].map((height, index) => <i style={{ height: `${height}%` }} key={index} />)}</div></div>
-          <div className="pms-search-terms"><strong>Search terms</strong><span>Qualified</span><p><b>tampa marketing agency</b><i>12 leads</i></p><p><b>google ads management tampa</b><i>9 leads</i></p><p><b>local ppc company</b><i>7 leads</i></p></div>
+          <div className="pms-search-terms"><strong>Search terms</strong><span>Review focus</span><p><b>ppc agency tampa</b><i>Local intent</i></p><p><b>google ads management tampa</b><i>Service match</i></p><p><b>local ppc company</b><i>Lead quality</i></p></div>
         </div>
-        <div className="pms-search-copy"><p className="eyebrow">Google Ads management</p><h2>Capture demand when customers are ready to act.</h2><p>Paid search works best when campaigns are organized around real services and meaningful intent. We separate high-value searches, control irrelevant traffic, improve message match, and give each priority a budget that can produce useful data.</p><ul><li>Keyword and search-term analysis</li><li>Campaign and ad-group structure</li><li>Negative keyword management</li><li>Geographic and schedule targeting</li><li>Ad copy and asset testing</li><li>Budget and bidding adjustments</li></ul><SiteLink className="button button-purple" href="/contact">Talk About Google Ads</SiteLink></div>
+        <div className="pms-search-copy"><p className="eyebrow">Tampa Google Ads management</p><h2>Capture demand when customers are ready to act.</h2><p>Paid search works best when campaigns are organized around real services, meaningful intent, and the Tampa Bay locations a business can serve. We separate high-value searches, control irrelevant traffic, improve message match, and give each priority a budget that can produce useful data.</p><ul><li>Keyword and search-term analysis</li><li>Campaign and ad-group structure</li><li>Negative keyword management</li><li>Geographic and schedule targeting</li><li>Ad copy and asset testing</li><li>Budget and bidding adjustments</li></ul><SiteLink className="button button-purple" href="/contact">Talk About Google Ads</SiteLink></div>
       </section>
 
       <section className="pms-creative-section">
         <div className="pms-creative-copy"><p className="eyebrow">Paid social &amp; remarketing</p><h2>Use creative to earn attention, then give it somewhere useful to go.</h2><p>Search campaigns capture existing demand. Paid social can introduce an offer, build recognition, promote timely opportunities, and reconnect with previous visitors. Strong campaigns require more than targeting. The image, message, offer, format, frequency, and landing experience must work together.</p><div className="pms-creative-pills"><span>Audience strategy</span><span>Creative testing</span><span>Lead campaigns</span><span>Remarketing</span><span>Offer messaging</span></div></div>
         <div className="pms-social-stack" aria-label="Paid social advertisement examples">
           <article className="pms-social-ad pms-social-ad-one"><div><span>V</span><p><strong>Velvet Ink Media</strong><small>Sponsored</small></p><b>•••</b></div><section><i>LOCAL</i><strong>Be seen when Tampa customers are ready.</strong><span>Start with a focused visibility plan.</span></section><footer><p><small>VELVETINKMEDIA.COM</small><strong>Local marketing that connects.</strong></p><b>Learn More</b></footer></article>
-          <article className="pms-social-ad pms-social-ad-two"><div><span>V</span><p><strong>Velvet Ink Media</strong><small>Sponsored</small></p><b>•••</b></div><section><small>CAMPAIGN RESULT</small><strong>+31%</strong><p>more qualified leads</p><div><i /><i /><i /><i /></div></section><footer><p><small>PAID MEDIA</small><strong>Turn attention into action.</strong></p><b>Learn More</b></footer></article>
+          <article className="pms-social-ad pms-social-ad-two"><div><span>V</span><p><strong>Velvet Ink Media</strong><small>Sponsored</small></p><b>•••</b></div><section><small>CAMPAIGN PRIORITY</small><strong>LEAD</strong><p>quality over volume</p><div><i /><i /><i /><i /></div></section><footer><p><small>PAID MEDIA</small><strong>Turn attention into action.</strong></p><b>Learn More</b></footer></article>
         </div>
       </section>
 
@@ -257,12 +253,12 @@ export default function PaidMediaPage() {
           <div className="pms-landing-browser"><div><span /><span /><span /></div><section><small>Tampa local marketing</small><h3>Reach more ready-to-act customers.</h3><p>Focused campaigns. Clear measurement. Better next steps.</p><b>Request a Strategy Call</b></section><aside><strong>Why businesses choose us</strong><i /><i /><i /></aside></div>
           <ul><li><span>01</span><div><strong>Message match</strong><p>The headline, offer, and page content continue the promise made in the ad.</p></div></li><li><span>02</span><div><strong>Focused action</strong><p>The visitor has one clear next step without unrelated navigation or competing offers.</p></div></li><li><span>03</span><div><strong>Trust &amp; proof</strong><p>Reviews, expertise, details, and expectations reduce uncertainty before the form or call.</p></div></li><li><span>04</span><div><strong>Mobile usability</strong><p>Fast pages, readable content, and accessible controls support customers on the move.</p></div></li></ul>
         </div>
-        <div className="pms-landing-cta"><strong>Need a stronger campaign destination?</strong><p>We can improve an existing page or build a focused landing experience within a larger website strategy.</p><SiteLink className="capability-button" href="/web-design">Explore Web Design <ArrowIcon /></SiteLink></div>
+        <div className="pms-landing-cta"><strong>Need a stronger campaign destination?</strong><p>We can improve an existing page or build a focused landing experience within a larger website strategy.</p><SiteLink className="capability-button" href="/web-design">Explore Web Design</SiteLink></div>
       </section>
 
       <section className="pms-measurement-section">
         <div className="pms-measurement-copy"><p className="eyebrow">Conversion tracking &amp; lead quality</p><h2>Measure what happens after the click.</h2><p>Clicks, impressions, and click-through rate help diagnose performance, but they do not tell you whether the campaign created a good customer. We connect advertising data with calls, forms, bookings, sales, and lead feedback whenever the business systems allow it.</p><p>This makes it possible to distinguish a cheap lead from a valuable one and redirect budget toward the searches, audiences, messages, and locations that create better opportunities.</p></div>
-        <div className="pms-measurement-panel"><p>Campaign performance</p><div className="pms-measurement-summary"><article><small>Spend</small><strong>$6,240</strong></article><article><small>Qualified leads</small><strong>48</strong></article><article><small>Cost per qualified lead</small><strong>$130</strong></article></div><div className="pms-attribution"><span>Search ad</span><i /><span>Landing page</span><i /><span>Qualified lead</span></div><div className="pms-quality-row"><span>Lead quality</span><div><i /><i /><i /><i /><i /></div><strong>82%</strong></div></div>
+        <div className="pms-measurement-panel"><p>Measurement framework</p><div className="pms-measurement-summary"><article><small>Ad spend</small><strong>Tracked</strong></article><article><small>Qualified leads</small><strong>Reviewed</strong></article><article><small>Sales feedback</small><strong>Connected</strong></article></div><div className="pms-attribution"><span>Search ad</span><i /><span>Landing page</span><i /><span>Qualified lead</span></div><div className="pms-quality-row"><span>Lead quality</span><div><i /><i /><i /><i /><i /></div><strong>Useful</strong></div></div>
       </section>
 
       <section className="pms-process-section">
