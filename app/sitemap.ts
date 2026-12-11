@@ -5,7 +5,7 @@ import type { MetadataRoute } from "next";
 const routes = [
   { path: "", lastModified: "2026-12-04" },
   { path: "/services", lastModified: "2026-12-04" },
-  { path: "/web-design", lastModified: "2026-12-04" },
+  { path: "/web-design", lastModified: "2026-12-11" },
   { path: "/web-design-promo", lastModified: "2026-09-18" },
   { path: "/local-seo", lastModified: "2026-10-26" },
   { path: "/geo-aeo", lastModified: "2026-10-26" },
@@ -13,7 +13,8 @@ const routes = [
   { path: "/content-marketing", lastModified: "2026-12-04" },
   { path: "/social-media", lastModified: "2026-08-17" },
   { path: "/about-us", lastModified: "2026-08-17" },
-  { path: "/work", lastModified: "2026-12-04" },
+  { path: "/work", lastModified: "2026-12-11" },
+  { path: "/work/citrus-demolition", lastModified: "2026-12-11" },
   { path: "/contact", lastModified: "2026-09-19" },
   { path: "/privacy-policy", lastModified: "2026-09-20" },
   { path: "/blog", lastModified: "2026-12-04" },

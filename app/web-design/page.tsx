@@ -341,6 +341,7 @@ export default function WebDesignPage() {
               <h3>Citrus Demolition &amp; Land Clearing</h3>
               <p>A direct, service-led website that makes demolition, land clearing, licensing, and estimate requests easy to understand.</p>
               <p className="wds-proof-outcome"><strong>Outcome</strong> A clearer path from local service need to a qualified estimate request.</p>
+              <SiteLink className="wds-proof-case-link" href="/work/citrus-demolition">View the Citrus Demolition Case Study</SiteLink>
             </div>
           </article>
 

@@ -1,0 +1,86 @@
+/* Citrus Demolition website case study */
+.citrus-case-page { background: var(--paper); color: var(--ink); }
+.citrus-case-hero { padding: clamp(96px, 10vw, 160px) clamp(24px, 6vw, 104px) clamp(80px, 9vw, 140px); position: relative; overflow: hidden; background-image: linear-gradient(rgba(9,9,9,.06) 1px, transparent 1px), linear-gradient(90deg, rgba(9,9,9,.06) 1px, transparent 1px); background-size: 36px 36px; }
+.citrus-case-hero::after { content: ""; width: min(42vw, 690px); aspect-ratio: 1; position: absolute; top: 48px; right: -15%; border-radius: 50%; background: var(--purple-soft); filter: blur(2px); z-index: 0; }
+.citrus-case-hero > * { position: relative; z-index: 1; }
+.citrus-case-hero-copy { max-width: 1280px; }
+.citrus-case-hero h1 { max-width: 1240px; margin: 0; font-size: clamp(58px, 7.4vw, 132px); font-weight: 900; line-height: .89; letter-spacing: -.078em; }
+.citrus-case-hero h1 span { color: var(--purple-dark); }
+.citrus-case-lead { max-width: 890px; margin: 34px 0 0; color: var(--muted); font-size: clamp(21px, 2vw, 31px); line-height: 1.48; }
+.citrus-case-actions { margin-top: 40px; display: flex; flex-wrap: wrap; gap: 14px; }
+.citrus-case-browser { margin-top: clamp(70px, 9vw, 135px); overflow: hidden; border: 2px solid var(--ink); border-radius: 28px; background: var(--white); box-shadow: 19px 20px 0 var(--purple-soft); }
+.citrus-case-browser-bar { height: 62px; padding: 0 24px; display: flex; align-items: center; gap: 9px; border-bottom: 2px solid var(--ink); background: #f5f2ee; }
+.citrus-case-browser-bar i { width: 11px; height: 11px; display: block; border-radius: 50%; background: var(--ink); }
+.citrus-case-browser-bar span { margin-left: 12px; color: var(--muted); font-size: 13px; font-weight: 850; }
+.citrus-case-browser-image { min-height: clamp(440px, 55vw, 950px); position: relative; background: #101010; }
+.citrus-case-browser-image img { object-fit: cover; object-position: top left; }
+.citrus-case-summary { margin-top: 48px; display: grid; grid-template-columns: repeat(3, 1fr); border-top: 2px solid var(--ink); border-bottom: 2px solid var(--ink); background: rgba(250,248,243,.9); }
+.citrus-case-summary > div { min-height: 135px; padding: 28px; display: flex; flex-direction: column; justify-content: space-between; border-right: 1px solid var(--ink); }
+.citrus-case-summary > div:last-child { border-right: 0; }
+.citrus-case-summary span, .citrus-case-brief-grid span { color: var(--purple-dark); font-size: 13px; font-weight: 900; letter-spacing: .1em; text-transform: uppercase; }
+.citrus-case-summary strong { font-size: clamp(19px, 1.5vw, 25px); line-height: 1.2; }
+
+.citrus-case-brief, .citrus-case-questions, .citrus-case-foundation, .citrus-case-next { padding: clamp(100px, 11vw, 175px) clamp(24px, 7vw, 112px); }
+.citrus-case-section-heading { max-width: 1220px; }
+.citrus-case-section-heading h2, .citrus-case-foundation h2, .citrus-case-next h2, .citrus-case-design-copy h2 { margin: 0; font-size: clamp(50px, 6vw, 98px); font-weight: 900; line-height: .95; letter-spacing: -.069em; }
+.citrus-case-brief { background: var(--white); }
+.citrus-case-brief-grid { margin-top: clamp(60px, 8vw, 120px); display: grid; grid-template-columns: repeat(3, 1fr); border-top: 2px solid var(--ink); border-bottom: 2px solid var(--ink); }
+.citrus-case-brief-grid article { min-height: 390px; padding: 32px; display: flex; flex-direction: column; border-right: 1px solid var(--ink); }
+.citrus-case-brief-grid article:last-child { border-right: 0; }
+.citrus-case-brief-grid p { margin: auto 0 0; color: var(--muted); font-size: clamp(21px, 1.85vw, 29px); line-height: 1.48; }
+
+.citrus-case-questions { display: grid; grid-template-columns: .78fr 1.22fr; gap: clamp(65px, 10vw, 175px); background: var(--lime-soft); }
+.citrus-case-questions .citrus-case-section-heading > p:last-child { max-width: 710px; margin: 30px 0 0; color: var(--muted); line-height: 1.6; }
+.citrus-case-question-list { border-top: 2px solid var(--ink); }
+.citrus-case-question-list article { padding: 30px 0; display: grid; grid-template-columns: 48px .85fr 1.15fr; gap: 24px; border-bottom: 1px solid var(--ink); }
+.citrus-case-question-list article > span { color: var(--purple-dark); font-size: 13px; font-weight: 900; }
+.citrus-case-question-list h3 { margin: 0; font-size: clamp(25px, 2vw, 34px); line-height: 1.08; letter-spacing: -.04em; }
+.citrus-case-question-list p { margin: 0; color: var(--muted); line-height: 1.55; }
+
+.citrus-case-design { display: grid; grid-template-columns: 1.05fr .95fr; background: #241031; color: var(--white); }
+.citrus-case-design-visual { min-height: 980px; position: relative; overflow: hidden; }
+.citrus-case-design-visual img { object-fit: cover; object-position: top left; }
+.citrus-case-design-copy { padding: clamp(85px, 8vw, 135px) clamp(30px, 6vw, 100px); }
+.citrus-case-design-copy .eyebrow { color: #d3adff; }
+.citrus-case-decision-list { margin-top: 65px; border-top: 1px solid rgba(255,255,255,.55); }
+.citrus-case-decision-list article { padding: 26px 0; display: grid; grid-template-columns: 55px 1fr; gap: 15px; border-bottom: 1px solid rgba(255,255,255,.3); }
+.citrus-case-decision-list article > span { color: #d3adff; font-size: 13px; font-weight: 900; }
+.citrus-case-decision-list h3 { margin: 0 0 9px; font-size: clamp(26px, 2.1vw, 37px); line-height: 1; letter-spacing: -.045em; }
+.citrus-case-decision-list p { margin: 0; color: rgba(255,255,255,.7); line-height: 1.55; }
+
+.citrus-case-foundation { display: grid; grid-template-columns: 1fr .72fr .58fr; align-items: start; gap: clamp(55px, 8vw, 130px); background: var(--blue-soft); }
+.citrus-case-foundation > p { margin: 42px 0 0; color: var(--muted); font-size: clamp(21px, 1.8vw, 28px); line-height: 1.55; }
+.citrus-case-foundation ul { margin: 42px 0 0; padding: 0; list-style: none; border-top: 2px solid var(--ink); }
+.citrus-case-foundation li { padding: 18px 0; border-bottom: 1px solid var(--ink); font-weight: 850; line-height: 1.35; }
+
+.citrus-case-next { background: var(--paper); }
+.citrus-case-next h2 { max-width: 1320px; }
+.citrus-case-next h2 a { color: var(--purple-dark); text-decoration: underline; text-decoration-thickness: .06em; text-underline-offset: .1em; }
+
+@media (max-width: 1100px) {
+  .citrus-case-questions, .citrus-case-design, .citrus-case-foundation { grid-template-columns: 1fr; }
+  .citrus-case-design-visual { min-height: 720px; }
+  .citrus-case-foundation > p, .citrus-case-foundation ul { margin-top: 0; }
+}
+
+@media (max-width: 760px) {
+  .citrus-case-hero, .citrus-case-brief, .citrus-case-questions, .citrus-case-foundation, .citrus-case-next { padding-left: 20px; padding-right: 20px; }
+  .citrus-case-hero { padding-top: 78px; }
+  .citrus-case-hero h1 { font-size: clamp(58px, 17vw, 78px); }
+  .citrus-case-actions { display: grid; }
+  .citrus-case-actions .button { width: 100%; }
+  .citrus-case-browser { border-radius: 18px; box-shadow: 10px 11px 0 var(--purple-soft); }
+  .citrus-case-browser-bar { height: 50px; padding: 0 14px; }
+  .citrus-case-browser-bar span { max-width: 185px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .citrus-case-browser-image { min-height: 345px; }
+  .citrus-case-summary, .citrus-case-brief-grid { grid-template-columns: 1fr; }
+  .citrus-case-summary > div, .citrus-case-brief-grid article { border-right: 0; border-bottom: 1px solid var(--ink); }
+  .citrus-case-summary > div:last-child, .citrus-case-brief-grid article:last-child { border-bottom: 0; }
+  .citrus-case-brief-grid article { min-height: 285px; padding: 28px 20px; }
+  .citrus-case-question-list article { grid-template-columns: 38px 1fr; gap: 12px; }
+  .citrus-case-question-list p { grid-column: 2; }
+  .citrus-case-design { display: flex; flex-direction: column; }
+  .citrus-case-design-visual { min-height: 470px; }
+  .citrus-case-design-copy { padding: 85px 20px; }
+  .citrus-case-decision-list article { grid-template-columns: 38px 1fr; }
+}

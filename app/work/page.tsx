@@ -41,10 +41,10 @@ const structuredData = {
 };
 
 const projectIndex = [
-  ["01", "Hacker, Johnson & Smith", "Accounting", "Website strategy · UX · SEO"],
-  ["02", "Mobility Florida", "Mobility vehicles", "Web strategy · Local SEO · Conversion"],
-  ["03", "Florida demolition contractor", "Construction", "Web design · Service-area SEO · Content"],
-  ["04", "National Medicare publisher", "Insurance education", "Content strategy · Technical SEO · UX"],
+  { number: "01", name: "Hacker, Johnson & Smith", industry: "Accounting", services: "Website strategy · UX · SEO" },
+  { number: "02", name: "Mobility Florida", industry: "Mobility vehicles", services: "Web strategy · Local SEO · Conversion" },
+  { number: "03", name: "Citrus Demolition & Land Clearing", industry: "Construction", services: "Web design · Service-area content", href: "/work/citrus-demolition" },
+  { number: "04", name: "National Medicare publisher", industry: "Insurance education", services: "Content strategy · Technical SEO · UX" },
 ];
 
 function ArrowIcon() {
@@ -142,8 +142,8 @@ export default function WorkPage() {
           <p>Every engagement starts with the same question: what does the business need customers to understand or do next?</p>
         </div>
         <div className="work-index-rows">
-          {projectIndex.map(([number, name, industry, services]) => (
-            <article key={number}><span>{number}</span><h3>{name}</h3><p>{industry}</p><small>{services}</small></article>
+          {projectIndex.map(({ number, name, industry, services, href }) => (
+            <article key={number}><span>{number}</span><h3>{href ? <SiteLink href={href}>{name}</SiteLink> : name}</h3><p>{industry}</p><small>{services}</small></article>
           ))}
         </div>
       </section>
